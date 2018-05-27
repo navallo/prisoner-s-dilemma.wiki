@@ -1,6 +1,6 @@
 ## prisoner-s-dilemma with four-state finite state machine  
 
-
+[pd](prisoner-s-dilemma/figures/sample.png)
 Parameters:
 A total of 1000 generations. In each generation randomly select 100 pairs of players and repeat the game 20 times. The proportion of elites is 0.1 and mutation rate is 0.005.  
 
